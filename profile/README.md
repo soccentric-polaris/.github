@@ -1,6 +1,6 @@
 # Polaris
 
-Open-source embedded Linux platform for **Renesas RZ/G2L**, from [SoCcentric](https://github.com/Soccentric).
+Open-source embedded Linux platform for **Renesas RZ/G2L**, from [SOCCENTRIC](https://github.com/Soccentric).
 Free under AGPL-3.0 for personal use, education, research and prototyping. For closed-source products, contact info@soccentric.com for a production license.
 
 | Repository | Purpose |
