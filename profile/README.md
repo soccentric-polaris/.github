@@ -1,20 +1,31 @@
 # Polaris
 
 Open-source embedded Linux platform for **Renesas RZ/G2L**, from [SOCCENTRIC](https://github.com/Soccentric).
-Free under AGPL-3.0 for personal use, education, research and prototyping. For closed-source products, contact info@soccentric.com for a production license.
+
+Polaris-OS builds the device image from meta-polaris. On the device, Polaris-Client uses Polaris-HAL to check the hardware and reports to Polaris-Server, which Polaris-Dashboard displays. Polaris-Configuration and Polaris-Instrumentation manage the device, and Polaris-HQ manages a fleet.
+
+Start with [Polaris-OS](https://github.com/soccentric-polaris/Polaris-OS), which builds and flashes the image. Its README lists the known gaps.
+
+Project site: https://soccentric-polaris.github.io/
+
+## Repositories
 
 | Repository | Purpose |
 |---|---|
-| [Polaris-OS](https://github.com/soccentric-polaris/Polaris-OS) | Yocto/kas image build |
-| [meta-polaris](https://github.com/soccentric-polaris/meta-polaris) | Yocto layer for the board |
-| [Polaris-HAL](https://github.com/soccentric-polaris/Polaris-HAL) | Hardware abstraction layer (C++17) |
-| [Polaris-Client](https://github.com/soccentric-polaris/Polaris-Client) | gRPC client (C++17) |
-| [Polaris-Server](https://github.com/soccentric-polaris/Polaris-Server) | Test server (Drogon, C++) |
-| [Polaris-Configuration](https://github.com/soccentric-polaris/Polaris-Configuration) | WebConfig on-device configuration |
-| [Polaris-Dashboard](https://github.com/soccentric-polaris/Polaris-Dashboard) | HTML5 dashboard |
-| [Polaris-PySDK](https://github.com/soccentric-polaris/Polaris-PySDK) | Python SDK |
-| [Polaris-Instrumentation](https://github.com/soccentric-polaris/Polaris-Instrumentation) | On-device management and observability |
+| [Polaris-OS](https://github.com/soccentric-polaris/Polaris-OS) | Builds the Linux image, SDKs and update packages (Yocto, kas) |
+| [meta-polaris](https://github.com/soccentric-polaris/meta-polaris) | Yocto layer with the image recipes and board configuration |
+| [Polaris-HAL](https://github.com/soccentric-polaris/Polaris-HAL) | Hardware abstraction library and gRPC definitions (C++) |
+| [Polaris-Client](https://github.com/soccentric-polaris/Polaris-Client) | On-device client that runs hardware checks (C++) |
+| [Polaris-Server](https://github.com/soccentric-polaris/Polaris-Server) | Collects and manages test data (C++, PostgreSQL) |
+| [Polaris-Dashboard](https://github.com/soccentric-polaris/Polaris-Dashboard) | Web console for the server |
+| [Polaris-PySDK](https://github.com/soccentric-polaris/Polaris-PySDK) | Python SDK for the client |
+| [Polaris-Configuration](https://github.com/soccentric-polaris/Polaris-Configuration) | WebConfig, the on-device configuration service |
+| [Polaris-Instrumentation](https://github.com/soccentric-polaris/Polaris-Instrumentation) | On-device management and observability services |
 | [Polaris-HQ](https://github.com/soccentric-polaris/Polaris-HQ) | Fleet management |
-| [Polaris-Hardware](https://github.com/soccentric-polaris/Polaris-Hardware) | Hardware documentation |
+| [Polaris-Hardware-Reference-Design](https://github.com/soccentric-polaris/Polaris-Hardware-Reference-Design) | Reference board and enclosure |
 
-Contributions go to the `develop` branch. See the shared [contributing guide](https://github.com/soccentric-polaris/.github/blob/main/CONTRIBUTING.md).
+## Licensing
+
+Free under AGPL-3.0 for personal use, education, research and prototyping. For closed-source products, contact info@soccentric.com for a production license.
+
+Contributions are welcome: see the [contributing guide](https://github.com/soccentric-polaris/.github/blob/master/CONTRIBUTING.md). Report security problems as described in the [security policy](https://github.com/soccentric-polaris/.github/blob/master/SECURITY.md), not in a public issue.
